@@ -1,0 +1,32 @@
+feature,type,description,role
+mean radius,float64,Mean distance from the center to points on the cell nucleus perimeter; Mean across measured cell nuclei,input
+mean texture,float64,Standard deviation of grayscale values; Mean across measured cell nuclei,input
+mean perimeter,float64,Length of the cell nucleus boundary; Mean across measured cell nuclei,input
+mean area,float64,Area of the cell nucleus; Mean across measured cell nuclei,input
+mean smoothness,float64,Local variation in radius lengths; Mean across measured cell nuclei,input
+mean compactness,float64,Perimeter squared divided by area minus 1.0; Mean across measured cell nuclei,input
+mean concavity,float64,Severity of concave sections of the cell nucleus contour; Mean across measured cell nuclei,input
+mean concave points,float64,Number of concave portions of the cell nucleus contour; Mean across measured cell nuclei,input
+mean symmetry,float64,Symmetry of the cell nucleus; Mean across measured cell nuclei,input
+mean fractal dimension,float64,Coastline approximation minus 1; Mean across measured cell nuclei,input
+radius error,float64,Mean distance from the center to points on the cell nucleus perimeter; Standard error,input
+texture error,float64,Standard deviation of grayscale values; Standard error,input
+perimeter error,float64,Length of the cell nucleus boundary; Standard error,input
+area error,float64,Area of the cell nucleus; Standard error,input
+smoothness error,float64,Local variation in radius lengths; Standard error,input
+compactness error,float64,Perimeter squared divided by area minus 1.0; Standard error,input
+concavity error,float64,Severity of concave sections of the cell nucleus contour; Standard error,input
+concave points error,float64,Number of concave portions of the cell nucleus contour; Standard error,input
+symmetry error,float64,Symmetry of the cell nucleus; Standard error,input
+fractal dimension error,float64,Coastline approximation minus 1; Standard error,input
+worst radius,float64,Mean distance from the center to points on the cell nucleus perimeter; Worst (mean of three largest values),input
+worst texture,float64,Standard deviation of grayscale values; Worst (mean of three largest values),input
+worst perimeter,float64,Length of the cell nucleus boundary; Worst (mean of three largest values),input
+worst area,float64,Area of the cell nucleus; Worst (mean of three largest values),input
+worst smoothness,float64,Local variation in radius lengths; Worst (mean of three largest values),input
+worst compactness,float64,Perimeter squared divided by area minus 1.0; Worst (mean of three largest values),input
+worst concavity,float64,Severity of concave sections of the cell nucleus contour; Worst (mean of three largest values),input
+worst concave points,float64,Number of concave portions of the cell nucleus contour; Worst (mean of three largest values),input
+worst symmetry,float64,Symmetry of the cell nucleus; Worst (mean of three largest values),input
+worst fractal dimension,float64,Coastline approximation minus 1; Worst (mean of three largest values),input
+target,int64,"Diagnosis label: 0 = malignant, 1 = benign",target
