@@ -1,0 +1,32 @@
+Feature,Type,Description
+mean radius,Numeric,Distance from center to perimeter
+mean texture,Numeric,Variation in grayscale values
+mean perimeter,Numeric,Boundary length of the nucleus
+mean area,Numeric,Area of the nucleus
+mean smoothness,Numeric,Variation in radius lengths
+mean compactness,Numeric,Shape compactness
+mean concavity,Numeric,Severity of concave sections
+mean concave points,Numeric,Number of concave portions
+mean symmetry,Numeric,Symmetry of the nucleus
+mean fractal dimension,Numeric,Complexity of nucleus boundary
+radius error,Numeric,Distance from center to perimeter
+texture error,Numeric,Variation in grayscale values
+perimeter error,Numeric,Boundary length of the nucleus
+area error,Numeric,Area of the nucleus
+smoothness error,Numeric,Variation in radius lengths
+compactness error,Numeric,Shape compactness
+concavity error,Numeric,Severity of concave sections
+concave points error,Numeric,Number of concave portions
+symmetry error,Numeric,Symmetry of the nucleus
+fractal dimension error,Numeric,Complexity of nucleus boundary
+worst radius,Numeric,Distance from center to perimeter
+worst texture,Numeric,Variation in grayscale values
+worst perimeter,Numeric,Boundary length of the nucleus
+worst area,Numeric,Area of the nucleus
+worst smoothness,Numeric,Variation in radius lengths
+worst compactness,Numeric,Shape compactness
+worst concavity,Numeric,Severity of concave sections
+worst concave points,Numeric,Number of concave portions
+worst symmetry,Numeric,Symmetry of the nucleus
+worst fractal dimension,Numeric,Complexity of nucleus boundary
+target,Categorical,"Diagnosis: 0 = malignant, 1 = benign"
